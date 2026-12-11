@@ -1,0 +1,10 @@
+{
+  "name": "aistudio-pstack-demo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "pstack:install": "npx open-pstack",
+    "pstack:check": "node scripts/check-pstack.mjs"
+  }
+}
